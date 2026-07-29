@@ -1,0 +1,3 @@
+-- AlterTable
+ALTER TABLE "Url" ADD COLUMN     "clicks" INTEGER NOT NULL DEFAULT 0,
+ADD COLUMN     "lastVisited" TIMESTAMP(3);
